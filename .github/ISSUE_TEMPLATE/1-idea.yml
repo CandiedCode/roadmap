@@ -1,7 +1,7 @@
 name: Idea
 description: A product or project worth considering, before committing time to it
 title: "[Idea]: "
-labels: ["type:idea"]
+type: Idea
 body:
   - type: textarea
     id: problem

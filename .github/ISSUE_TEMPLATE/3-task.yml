@@ -1,7 +1,7 @@
 name: Task
 description: A single piece of work, such as an assignment, a feature, a post, or something to learn
 title: "[Task]: "
-labels: ["type:task"]
+type: Task
 body:
   - type: markdown
     attributes:
