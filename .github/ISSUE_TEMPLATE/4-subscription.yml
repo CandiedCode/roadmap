@@ -35,16 +35,28 @@ body:
     validations:
       required: true
   - type: dropdown
-    id: time-box
+    id: size
     attributes:
-      label: Time box for setup and first use
+      label: Size
+      description: Points for setup and first use, on the same scale as tasks
       options:
-        - 1 hour
-        - 2 hours
-        - 4 hours
-        - 8 hours
+        - "1"
+        - "2"
+        - "3"
+        - "5"
+        - "8"
+        - "13"
+        - "21"
     validations:
       required: true
+  - type: input
+    id: estimate
+    attributes:
+      label: Estimate
+      description: Rough time, if I have a guess. Use m, h, d, or w.
+      placeholder: e.g. 30m, 1h, 2d, 1w
+    validations:
+      required: false
   - type: textarea
     id: done
     attributes:

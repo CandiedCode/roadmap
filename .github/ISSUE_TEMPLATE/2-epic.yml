@@ -20,13 +20,29 @@ body:
       placeholder: YYYY-MM-DD
     validations:
       required: true
-  - type: input
-    id: weekly-hours
+  - type: dropdown
+    id: size
     attributes:
-      label: Weekly time budget
-      placeholder: e.g. 5 hours
+      label: Size
+      description: Points for effort and uncertainty compared with other epics, not hours
+      options:
+        - "1"
+        - "2"
+        - "3"
+        - "5"
+        - "8"
+        - "13"
+        - "21"
     validations:
       required: true
+  - type: input
+    id: estimate
+    attributes:
+      label: Estimate
+      description: Rough time, if I have a guess. Use m, h, d, or w.
+      placeholder: e.g. 30m, 1h, 2d, 1w
+    validations:
+      required: false
   - type: textarea
     id: done
     attributes:
