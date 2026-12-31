@@ -47,9 +47,10 @@ body:
     id: done
     attributes:
       label: How do I know this is done?
-      value: |
-        - [ ] 
-        - [ ] 
+      description: A checklist of outcomes I can verify
+      placeholder: |
+        - [ ] First outcome
+        - [ ] Second outcome
     validations:
       required: true
   - type: textarea

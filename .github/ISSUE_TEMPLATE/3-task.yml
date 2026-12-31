@@ -46,8 +46,9 @@ body:
     id: done
     attributes:
       label: How do I know this is done?
-      value: |
-        - [ ] 
+      description: A checklist of what exists or works when this is finished
+      placeholder: |
+        - [ ] What exists or works when this is finished
     validations:
       required: true
   - type: textarea

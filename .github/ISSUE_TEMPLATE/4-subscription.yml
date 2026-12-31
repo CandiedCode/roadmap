@@ -23,7 +23,7 @@ body:
     id: decide-by
     attributes:
       label: Decide by
-      description: About 30 days before it ends
+      description: After my first real use, and before it renews. For a year-long plan, about 30 days before it ends.
       placeholder: YYYY-MM-DD
     validations:
       required: true
