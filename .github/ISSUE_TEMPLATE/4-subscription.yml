@@ -1,0 +1,76 @@
+name: Subscription
+description: Set up and try a tool, then decide whether to keep it before it renews
+title: "[Subscription]: "
+labels: ["type:task", "area:subscription"]
+body:
+  - type: markdown
+    attributes:
+      value: This repo is public. Leave out account details, license keys, and billing information.
+  - type: input
+    id: tool
+    attributes:
+      label: Tool
+    validations:
+      required: true
+  - type: input
+    id: expires
+    attributes:
+      label: Free period ends
+      placeholder: YYYY-MM-DD
+    validations:
+      required: true
+  - type: input
+    id: decide-by
+    attributes:
+      label: Decide by
+      description: After my first real use, and before it renews. For a year-long plan, about 30 days before it ends.
+      placeholder: YYYY-MM-DD
+    validations:
+      required: true
+  - type: textarea
+    id: first-use
+    attributes:
+      label: What real thing will I use it for first?
+      description: Something that would exist afterward, not "learn the tool"
+    validations:
+      required: true
+  - type: dropdown
+    id: size
+    attributes:
+      label: Size
+      description: Points for setup and first use, on the same scale as tasks
+      options:
+        - "1"
+        - "2"
+        - "3"
+        - "5"
+        - "8"
+        - "13"
+        - "21"
+    validations:
+      required: true
+  - type: input
+    id: estimate
+    attributes:
+      label: Estimate
+      description: Rough time, if I have a guess. Use m, h, d, or w.
+      placeholder: e.g. 30m, 1h, 2d, 1w
+    validations:
+      required: false
+  - type: textarea
+    id: done
+    attributes:
+      label: How do I know this is done?
+      value: |
+        - [ ] Auto-renewal is off, or a cancellation reminder is set
+        - [ ] Used it for the real thing above
+        - [ ] Wrote down whether it is worth paying for
+        - [ ] Decided to keep or cancel
+    validations:
+      required: true
+  - type: textarea
+    id: resources
+    attributes:
+      label: Resources
+    validations:
+      required: false
