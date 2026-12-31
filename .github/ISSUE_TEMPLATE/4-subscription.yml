@@ -1,7 +1,8 @@
 name: Subscription
 description: Set up and try a tool, then decide whether to keep it before it renews
 title: "[Subscription]: "
-labels: ["type:task", "area:subscription"]
+type: Task
+labels: ["area:subscription"]
 body:
   - type: markdown
     attributes:

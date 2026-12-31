@@ -1,7 +1,7 @@
 name: Epic
 description: A product, class, or larger goal that breaks down into tasks
 title: "[Epic]: "
-labels: ["type:epic"]
+type: Epic
 body:
   - type: markdown
     attributes:
