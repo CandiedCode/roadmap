@@ -1,0 +1,38 @@
+name: Idea
+description: A product or project worth considering, before committing time to it
+title: "[Idea]: "
+labels: ["type:idea"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is the idea, and who is it for?
+      description: The problem it solves and who has that problem
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Why now?
+      description: A trend, a personal need, or something people keep asking for
+    validations:
+      required: true
+  - type: textarea
+    id: payoff
+    attributes:
+      label: What would I learn, use, or publish?
+      description: Skills, class topics, subscriptions it would use, and possible posts
+    validations:
+      required: true
+  - type: textarea
+    id: smallest-version
+    attributes:
+      label: What is the smallest version worth sharing?
+    validations:
+      required: true
+  - type: textarea
+    id: resources
+    attributes:
+      label: Resources
+    validations:
+      required: false

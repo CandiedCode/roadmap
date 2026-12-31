@@ -1,0 +1,47 @@
+name: Task
+description: A single piece of work, such as an assignment, a feature, a post, or something to learn
+title: "[Task]: "
+labels: ["type:task"]
+body:
+  - type: markdown
+    attributes:
+      value: Add an `area:` label, and set the parent epic if there is one.
+  - type: textarea
+    id: description
+    attributes:
+      label: What needs to be done?
+    validations:
+      required: true
+  - type: dropdown
+    id: time-box
+    attributes:
+      label: Time box
+      description: If it needs more than 8 hours, split it up
+      options:
+        - 1 hour
+        - 2 hours
+        - 4 hours
+        - 8 hours
+    validations:
+      required: true
+  - type: input
+    id: due
+    attributes:
+      label: Due date
+      placeholder: YYYY-MM-DD, if there is one
+    validations:
+      required: false
+  - type: textarea
+    id: done
+    attributes:
+      label: How do I know this is done?
+      value: |
+        - [ ] 
+    validations:
+      required: true
+  - type: textarea
+    id: resources
+    attributes:
+      label: Resources
+    validations:
+      required: false
