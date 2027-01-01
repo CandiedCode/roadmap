@@ -3,37 +3,53 @@ description: Set up and try a tool, then decide whether to keep it before it ren
 title: "[Subscription]: "
 type: Task
 labels: ["area:subscription"]
+projects: ["CandiedCode/3"]
+
 body:
   - type: markdown
     attributes:
       value: |
-        This repo is public. Leave out account details, license keys, and billing information.
+        ## 🧰 New subscription
+        > ⚠️ **This repo is public.** Leave out account details, license keys, and billing information.
 
-        After creating this, set Priority and Estimate (in hours) in the sidebar, and set Target date to the day to decide by: after my first real use, and before it renews. For a year-long plan, about 30 days before it ends.
+        **After creating it, in the sidebar:**
+        - 🔥 Set **Priority**
+        - 🎯 Set **Target date** to when I will first use it for something real
+        - ⏱️ Set **Estimate** in hours (30 minutes is 0.5, one day is 8)
+        - 📅 Add a milestone for the date it expires, if it does
   - type: input
     id: tool
     attributes:
-      label: Tool
+      label: "🧰 Tool"
     validations:
       required: true
   - type: input
     id: expires
     attributes:
-      label: Free period ends
-      placeholder: YYYY-MM-DD
+      label: "📅 Free period ends"
+      placeholder: YYYY-MM-DD, or "None" if it is paid with no end date
     validations:
       required: true
   - type: textarea
     id: first-use
     attributes:
-      label: What real thing will I use it for first?
+      label: "🎯 What real thing will I use it for first?"
       description: Something that would exist afterward, not "learn the tool"
     validations:
       required: true
   - type: textarea
+    id: examples
+    attributes:
+      label: "💡 Example ways to use it"
+      placeholder: |
+        - One way I might use it
+        - Another way
+    validations:
+      required: false
+  - type: textarea
     id: done
     attributes:
-      label: How do I know this is done?
+      label: "✅ How do I know this is done?"
       value: |
         - [ ] Auto-renewal is off, or a cancellation reminder is set
         - [ ] Used it for the real thing above
@@ -44,6 +60,6 @@ body:
   - type: textarea
     id: resources
     attributes:
-      label: Resources
+      label: "🔗 Resources"
     validations:
       required: false

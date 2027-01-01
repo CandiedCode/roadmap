@@ -2,20 +2,30 @@ name: Task
 description: A single piece of work, such as an assignment, a feature, a post, or something to learn
 title: "[Task]: "
 type: Task
+projects: ["CandiedCode/3"]
+
 body:
   - type: markdown
     attributes:
-      value: After creating this, add an `area:` label, set Priority and Estimate (in hours) in the sidebar, and add a Target date and parent epic if there is one.
+      value: |
+        ## 📝 New task
+        One piece of work with a **clear finish line**.
+
+        **After creating it, in the sidebar:**
+        - 🏷️ Add an `area:` label
+        - 🔥 Set **Priority**, and a **Target date** if there is one
+        - ⏱️ Set **Estimate** in hours (30 minutes is 0.5, one day is 8)
+        - 🧩 Set the parent epic if there is one
   - type: textarea
     id: description
     attributes:
-      label: What needs to be done?
+      label: "📝 What needs to be done?"
     validations:
       required: true
   - type: textarea
     id: done
     attributes:
-      label: How do I know this is done?
+      label: "✅ How do I know this is done?"
       description: A checklist of what exists or works when this is finished
       placeholder: |
         - [ ] What exists or works when this is finished
@@ -24,6 +34,6 @@ body:
   - type: textarea
     id: resources
     attributes:
-      label: Resources
+      label: "🔗 Resources"
     validations:
       required: false

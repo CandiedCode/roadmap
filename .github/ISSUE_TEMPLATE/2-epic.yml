@@ -2,21 +2,30 @@ name: Epic
 description: A product, class, or larger goal that breaks down into tasks
 title: "[Epic]: "
 type: Epic
+projects: ["CandiedCode/3"]
+
 body:
   - type: markdown
     attributes:
-      value: After creating this, add an `area:` label, set Priority, Target date, and Estimate (in hours) in the sidebar, and add tasks as sub-issues.
+      value: |
+        ## 🗺️ New epic
+        A product, class, or goal that takes **several tasks** to finish.
+
+        **After creating it, in the sidebar:**
+        - 🏷️ Add an `area:` label
+        - 🔥 Set **Priority** and **Target date**
+        - 🧩 Add tasks as sub-issues, and put the **Estimate** on those so hours are not counted twice
   - type: textarea
     id: outcome
     attributes:
-      label: What is the outcome, and why does it matter?
+      label: "🎯 What is the outcome, and why does it matter?"
       description: Link the idea it came from, if there is one
     validations:
       required: true
   - type: textarea
     id: done
     attributes:
-      label: How do I know this is done?
+      label: "✅ How do I know this is done?"
       description: A checklist of outcomes I can verify
       placeholder: |
         - [ ] First outcome
@@ -26,12 +35,12 @@ body:
   - type: textarea
     id: out-of-scope
     attributes:
-      label: What am I not doing?
+      label: "🚫 What am I not doing?"
     validations:
       required: false
   - type: textarea
     id: resources
     attributes:
-      label: Resources
+      label: "🔗 Resources"
     validations:
       required: false
