@@ -5,7 +5,7 @@ type: Epic
 body:
   - type: markdown
     attributes:
-      value: After creating this, add an `area:` label, set Priority and Target date in the sidebar, and add tasks as sub-issues.
+      value: After creating this, add an `area:` label, set Priority, Target date, and Estimate (in hours) in the sidebar, and add tasks as sub-issues.
   - type: textarea
     id: outcome
     attributes:
@@ -13,14 +13,6 @@ body:
       description: Link the idea it came from, if there is one
     validations:
       required: true
-  - type: input
-    id: estimate
-    attributes:
-      label: Estimate
-      description: Rough time, if I have a guess. Use m, h, d, or w.
-      placeholder: e.g. 30m, 1h, 2d, 1w
-    validations:
-      required: false
   - type: textarea
     id: done
     attributes:

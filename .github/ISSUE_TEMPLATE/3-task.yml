@@ -5,21 +5,13 @@ type: Task
 body:
   - type: markdown
     attributes:
-      value: After creating this, add an `area:` label, set Priority in the sidebar, and add a Target date and parent epic if there is one.
+      value: After creating this, add an `area:` label, set Priority and Estimate (in hours) in the sidebar, and add a Target date and parent epic if there is one.
   - type: textarea
     id: description
     attributes:
       label: What needs to be done?
     validations:
       required: true
-  - type: input
-    id: estimate
-    attributes:
-      label: Estimate
-      description: Rough time, if I have a guess. Use m, h, d, or w.
-      placeholder: e.g. 30m, 1h, 2d, 1w
-    validations:
-      required: false
   - type: textarea
     id: done
     attributes:

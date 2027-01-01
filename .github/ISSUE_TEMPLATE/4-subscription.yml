@@ -9,7 +9,7 @@ body:
       value: |
         This repo is public. Leave out account details, license keys, and billing information.
 
-        After creating this, set Priority in the sidebar, and set Target date to the day to decide by: after my first real use, and before it renews. For a year-long plan, about 30 days before it ends.
+        After creating this, set Priority and Estimate (in hours) in the sidebar, and set Target date to the day to decide by: after my first real use, and before it renews. For a year-long plan, about 30 days before it ends.
   - type: input
     id: tool
     attributes:
@@ -30,14 +30,6 @@ body:
       description: Something that would exist afterward, not "learn the tool"
     validations:
       required: true
-  - type: input
-    id: estimate
-    attributes:
-      label: Estimate
-      description: Rough time, if I have a guess. Use m, h, d, or w.
-      placeholder: e.g. 30m, 1h, 2d, 1w
-    validations:
-      required: false
   - type: textarea
     id: done
     attributes:
