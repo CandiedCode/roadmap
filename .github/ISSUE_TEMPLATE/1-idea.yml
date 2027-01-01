@@ -2,37 +2,94 @@ name: Idea
 description: A product or project worth considering, before committing time to it
 title: "[Idea]: "
 type: Idea
+projects: ["CandiedCode/3"]
+
 body:
+  - type: markdown
+    attributes:
+      value: |
+        ## 💡 New idea
+        Keep it short. An idea is a **maybe**, not a commitment.
+
+        **After creating it, in the sidebar:**
+        - 🏷️ Add an `area:` label
+        - 🔥 Set **Priority**
+  - type: markdown
+    attributes:
+      value: "## 💭 The idea"
   - type: textarea
     id: problem
     attributes:
-      label: What is the idea, and who is it for?
-      description: The problem it solves and who has that problem
+      label: "💡 What is the idea, and who is it for?"
+      description: 'One or two sentences on the problem, and who runs into it. "Just me" is a fine answer.'
+      placeholder: |
+        Students lose track of which papers they have read. A small app that summarizes and tags them, for me first and then other grad students.
     validations:
       required: true
+  - type: markdown
+    attributes:
+      value: "## 🔎 Is it worth doing?"
   - type: textarea
     id: evidence
     attributes:
-      label: Why now?
-      description: A trend, a personal need, or something people keep asking for
+      label: "⏰ Why now?"
+      description: 'What makes this timely: a trend, something that keeps annoying me, or a question people keep asking'
+      placeholder: |
+        My trends bot flagged this topic three weeks in a row, and I hit the problem myself every time I study.
     validations:
       required: true
   - type: textarea
     id: payoff
     attributes:
-      label: What would I learn, use, or publish?
-      description: Skills, class topics, subscriptions it would use, and possible posts
+      label: "🚀 What would I learn, use, or publish?"
+      description: 'Skills or class topics it would teach me, subscriptions it would use, and posts it could turn into'
+      placeholder: |
+        - Learn: text classification, which ties into ECE 6254
+        - Use: Mobbin for the layout, PostHog to see what people click
+        - Publish: a short post on what the model got wrong
     validations:
       required: true
+  - type: textarea
+    id: existing
+    attributes:
+      label: "🔍 What already exists?"
+      description: 'Tools or projects that already do this, and what they miss'
+      placeholder: |
+        Two paper managers do this, but both are paid and neither lets me choose my own tags.
+    validations:
+      required: false
+  - type: textarea
+    id: unknowns
+    attributes:
+      label: "❓ What am I assuming or unsure about?"
+      description: 'What would have to be true for this to work, and what I need to find out first'
+      placeholder: |
+        - Assuming short abstracts are enough to tag accurately
+        - Unsure whether I can get enough labeled examples
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: "## 🌱 First step"
   - type: textarea
     id: smallest-version
     attributes:
-      label: What is the smallest version worth sharing?
+      label: "🌱 What is the smallest version worth sharing?"
+      description: 'What I could finish in a week or two and would be happy to show someone'
+      placeholder: |
+        One page where I paste an abstract and get back three tags. No accounts, no saved history.
     validations:
       required: true
+  - type: markdown
+    attributes:
+      value: "## 🔗 Links"
   - type: textarea
     id: resources
     attributes:
-      label: Resources
+      label: "🔗 Resources"
+      description: 'Articles, similar projects, trend reports, or related issues'
+      placeholder: |
+        - Link to the trend report
+        - Related: #12
     validations:
       required: false
