@@ -16,24 +16,42 @@ body:
         - 🔥 Set **Priority**, and a **Target date** if there is one
         - ⏱️ Set **Estimate** in hours (30 minutes is 0.5, one day is 8)
         - 🧩 Set the parent epic if there is one
+  - type: markdown
+    attributes:
+      value: "## 📝 The work"
   - type: textarea
     id: description
     attributes:
       label: "📝 What needs to be done?"
+      description: 'What to do, where it happens, and where to start. Write enough that I could pick it up after two weeks away.'
+      placeholder: |
+        Draft and schedule a post about the first thing my software factory built. Screenshots are in the project README. Start from the "what went wrong" notes.
     validations:
       required: true
+  - type: markdown
+    attributes:
+      value: "## ✅ Finish line"
   - type: textarea
     id: done
     attributes:
       label: "✅ How do I know this is done?"
-      description: A checklist of what exists or works when this is finished
+      description: 'A checklist of what exists or works when this is finished'
       placeholder: |
-        - [ ] What exists or works when this is finished
+        - [ ] The post is scheduled in Buffer
+        - [ ] It links to the project
+        - [ ] The screenshots have alt text
     validations:
       required: true
+  - type: markdown
+    attributes:
+      value: "## 🔗 Links"
   - type: textarea
     id: resources
     attributes:
       label: "🔗 Resources"
+      description: 'Anything I would need to open to get started. For school, link to the assignment and leave out solutions.'
+      placeholder: |
+        - Link to the project README
+        - Related: #2
     validations:
       required: false

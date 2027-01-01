@@ -15,32 +15,55 @@ body:
         - 🏷️ Add an `area:` label
         - 🔥 Set **Priority** and **Target date**
         - 🧩 Add tasks as sub-issues, and put the **Estimate** on those so hours are not counted twice
+  - type: markdown
+    attributes:
+      value: "## 🎯 Outcome"
   - type: textarea
     id: outcome
     attributes:
       label: "🎯 What is the outcome, and why does it matter?"
-      description: Link the idea it came from, if there is one
+      description: 'What will be true when this is finished, and why I care. Link the idea it came from, if there is one.'
+      placeholder: |
+        Finish ECE 6254 with a solid grasp of the core methods, and come away with two posts explaining them in plain language.
     validations:
       required: true
+  - type: markdown
+    attributes:
+      value: "## ✅ Finish line"
   - type: textarea
     id: done
     attributes:
       label: "✅ How do I know this is done?"
-      description: A checklist of outcomes I can verify
+      description: 'A checklist of results I can verify. Close the epic when every box is ticked and its tasks are closed.'
       placeholder: |
-        - [ ] First outcome
-        - [ ] Second outcome
+        - [ ] All assignments are submitted on time
+        - [ ] The final project is turned in
+        - [ ] Two posts are published
     validations:
       required: true
+  - type: markdown
+    attributes:
+      value: "## 🚫 Limits"
   - type: textarea
     id: out-of-scope
     attributes:
       label: "🚫 What am I not doing?"
+      description: 'Tempting extras I am leaving out, so this stays finishable'
+      placeholder: |
+        - Optional readings, unless a topic is not clicking
+        - Turning the class project into a product
     validations:
       required: false
+  - type: markdown
+    attributes:
+      value: "## 🔗 Links"
   - type: textarea
     id: resources
     attributes:
       label: "🔗 Resources"
+      description: 'The original idea, syllabus, designs, docs, or related issues'
+      placeholder: |
+        - Idea: #8
+        - Link to the syllabus
     validations:
       required: false

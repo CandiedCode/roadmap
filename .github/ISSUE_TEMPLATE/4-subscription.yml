@@ -17,39 +17,55 @@ body:
         - 🎯 Set **Target date** to when I will first use it for something real
         - ⏱️ Set **Estimate** in hours (30 minutes is 0.5, one day is 8)
         - 📅 Add a milestone for the date it expires, if it does
+  - type: markdown
+    attributes:
+      value: "## 🧰 The tool"
   - type: input
     id: tool
     attributes:
       label: "🧰 Tool"
+      description: 'Name of the product, and the plan if I know it'
+      placeholder: Buffer
     validations:
       required: true
   - type: input
     id: expires
     attributes:
       label: "📅 Free period ends"
+      description: 'The last day before I would be charged'
       placeholder: YYYY-MM-DD, or "None" if it is paid with no end date
     validations:
       required: true
+  - type: markdown
+    attributes:
+      value: "## 🎯 Using it"
   - type: textarea
     id: first-use
     attributes:
       label: "🎯 What real thing will I use it for first?"
-      description: Something that would exist afterward, not "learn the tool"
+      description: 'Something that exists afterward, not "learn the tool"'
+      placeholder: |
+        Connect my main channel and schedule one week of posts.
     validations:
       required: true
   - type: textarea
     id: examples
     attributes:
       label: "💡 Example ways to use it"
+      description: 'Other things to try if the first use goes well'
       placeholder: |
-        - One way I might use it
-        - Another way
+        - Keep a backlog of post ideas
+        - Review which posts did best each month
     validations:
       required: false
+  - type: markdown
+    attributes:
+      value: "## ✅ Finish line"
   - type: textarea
     id: done
     attributes:
       label: "✅ How do I know this is done?"
+      description: 'Adjust these to fit the tool'
       value: |
         - [ ] Auto-renewal is off, or a cancellation reminder is set
         - [ ] Used it for the real thing above
@@ -57,9 +73,16 @@ body:
         - [ ] Decided to keep or cancel
     validations:
       required: true
+  - type: markdown
+    attributes:
+      value: "## 🔗 Links"
   - type: textarea
     id: resources
     attributes:
       label: "🔗 Resources"
+      description: 'Docs, tutorials, or the pricing page. Leave out links to my account.'
+      placeholder: |
+        - Link to the getting started guide
+        - Link to the pricing page
     validations:
       required: false
