@@ -5,34 +5,12 @@ type: Epic
 body:
   - type: markdown
     attributes:
-      value: Add an `area:` label, then add tasks as sub-issues.
+      value: After creating this, add an `area:` label, set Priority and Target date in the sidebar, and add tasks as sub-issues.
   - type: textarea
     id: outcome
     attributes:
       label: What is the outcome, and why does it matter?
       description: Link the idea it came from, if there is one
-    validations:
-      required: true
-  - type: input
-    id: target-date
-    attributes:
-      label: Target date
-      placeholder: YYYY-MM-DD
-    validations:
-      required: true
-  - type: dropdown
-    id: size
-    attributes:
-      label: Size
-      description: Points for effort and uncertainty compared with other epics, not hours
-      options:
-        - "1"
-        - "2"
-        - "3"
-        - "5"
-        - "8"
-        - "13"
-        - "21"
     validations:
       required: true
   - type: input

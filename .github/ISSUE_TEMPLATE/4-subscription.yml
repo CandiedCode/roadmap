@@ -6,7 +6,10 @@ labels: ["area:subscription"]
 body:
   - type: markdown
     attributes:
-      value: This repo is public. Leave out account details, license keys, and billing information.
+      value: |
+        This repo is public. Leave out account details, license keys, and billing information.
+
+        After creating this, set Priority in the sidebar, and set Target date to the day to decide by: after my first real use, and before it renews. For a year-long plan, about 30 days before it ends.
   - type: input
     id: tool
     attributes:
@@ -20,34 +23,11 @@ body:
       placeholder: YYYY-MM-DD
     validations:
       required: true
-  - type: input
-    id: decide-by
-    attributes:
-      label: Decide by
-      description: After my first real use, and before it renews. For a year-long plan, about 30 days before it ends.
-      placeholder: YYYY-MM-DD
-    validations:
-      required: true
   - type: textarea
     id: first-use
     attributes:
       label: What real thing will I use it for first?
       description: Something that would exist afterward, not "learn the tool"
-    validations:
-      required: true
-  - type: dropdown
-    id: size
-    attributes:
-      label: Size
-      description: Points for setup and first use, on the same scale as tasks
-      options:
-        - "1"
-        - "2"
-        - "3"
-        - "5"
-        - "8"
-        - "13"
-        - "21"
     validations:
       required: true
   - type: input
